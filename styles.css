@@ -212,7 +212,8 @@ body.xmas .site-header::after {
 }
 body.xmas .site-footer { border-top: 6px solid var(--green); }
 body.xmas .chip-label::before { content: "❄"; color: var(--green); }
-body.xmas .snow { display: block; position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 20; }
+/* La nieve va de fondo: detrás del contenido (z-index negativo), sin tapar textos ni tarjetas. */
+body.xmas .snow { display: block; position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: -1; }
 .flake { position: absolute; top: -24px; color: #9CC3EA; text-shadow: 0 0 3px rgba(255, 255, 255, .9), 0 0 6px rgba(90, 140, 200, .55); animation: fall linear infinite; will-change: transform; }
 @keyframes fall { to { transform: translate(var(--drift), 105vh) rotate(360deg); } }
 @keyframes twinkle { from { opacity: .55; } to { opacity: 1; } }
