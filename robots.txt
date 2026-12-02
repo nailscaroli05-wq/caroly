@@ -1,0 +1,16 @@
+# Carolí Nails — se permite el rastreo a buscadores y a asistentes de IA.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://nailscaroli05-wq.github.io/caroly/sitemap.xml
