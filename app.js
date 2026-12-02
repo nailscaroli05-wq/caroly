@@ -254,14 +254,6 @@
     });
   }
 
-  /* ── Carrusel de productos: flechas que desplazan el carril ── */
-  function initCarousel() {
-    var rail = $("product-grid");
-    function by(dir) { rail.scrollBy({ left: dir * Math.max(240, rail.clientWidth * 0.8), behavior: "smooth" }); }
-    $("car-prev").addEventListener("click", function () { by(-1); });
-    $("car-next").addEventListener("click", function () { by(1); });
-  }
-
   /* ── Efecto navideño (se activa con christmas: true en data.js) ── */
   function initChristmas() {
     if (!B.christmas) return;
@@ -287,7 +279,6 @@
 
   initChristmas();
   initFeatured();
-  initCarousel();
   renderServices();
   renderFilters();
   renderProducts();

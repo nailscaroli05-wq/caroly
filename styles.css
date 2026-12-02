@@ -129,25 +129,18 @@ a { color: var(--wine); }
 .nails-fig { margin: 0; }
 .nails-fig img { border-radius: 40% 60% 46% 54% / 40% 44% 56% 60%; box-shadow: var(--shadow); width: 100%; aspect-ratio: 1; object-fit: cover; }
 
-/* Productos: título a la izquierda y carrusel a la derecha */
-.shop-layout { display: grid; grid-template-columns: 300px 1fr; gap: 32px; align-items: center; min-width: 0; }
-.shop-head { min-width: 0; }
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+/* Productos: cuadrícula ordenada de tarjetas iguales */
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
 .chip { border: 1px solid var(--line); background: #fff; color: var(--wine); border-radius: 999px; padding: 8px 20px; font: 600 .92rem var(--sans); cursor: pointer; min-height: 44px; }
 .chip.is-on { background: var(--wine); color: #fff; border-color: var(--wine); }
-.carousel { position: relative; min-width: 0; }
-.product-grid { list-style: none; margin: 0; padding: 8px 4px 16px; display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--rose) transparent; }
-.product-grid > li { flex: 0 0 240px; scroll-snap-align: start; }
-.car-btn { position: absolute; top: 38%; z-index: 2; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--wine); font-size: 1.6rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow); display: grid; place-items: center; padding: 0 0 4px; }
-.car-prev { left: -14px; }
-.car-next { right: -14px; }
+.product-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(122,31,61,.08); }
-.card-media { position: relative; aspect-ratio: 1; background: var(--pink); }
-.card-media img { width: 100%; height: 100%; object-fit: cover; }
-.card-tag { position: absolute; left: 10px; top: 10px; background: rgba(255,255,255,.92); color: var(--wine); border-radius: 999px; padding: 3px 12px; font-size: .75rem; font-weight: 700; }
+.card-media { position: relative; aspect-ratio: 1; background: var(--pink); padding: 12px; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
+.card-tag { position: absolute; left: 22px; top: 22px; background: rgba(255,255,255,.92); color: var(--wine); border-radius: 999px; padding: 3px 12px; font-size: .75rem; font-weight: 700; }
 .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; background: var(--pink-soft); }
 .card-title { font-size: 1.05rem; font-family: var(--sans); font-weight: 700; }
-.card-desc { color: var(--muted); font-size: .86rem; flex: 1; margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card-desc { color: var(--muted); font-size: .86rem; flex: 1; margin: 0; }
 .card-price { font: 700 1.2rem var(--sans); color: var(--wine); margin: 4px 0 6px; }
 .static-fallback { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
 
@@ -225,7 +218,7 @@ body.xmas .snow { display: block; position: fixed; inset: 0; pointer-events: non
 @keyframes twinkle { from { opacity: .55; } to { opacity: 1; } }
 
 @media (max-width: 960px) {
-  .shop-layout { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
   .benefits { grid-template-columns: 1fr 1fr; }
   .benefits li:nth-child(3) { border-left: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -242,9 +235,9 @@ body.xmas .snow { display: block; position: fixed; inset: 0; pointer-events: non
   .cart-label { display: none; }
   .contact-card { padding: 26px 22px; }
   .topbar-row > span:first-child { font-size: .72rem; }
-  .car-prev { left: 0; } .car-next { right: 0; }
 }
 @media (max-width: 560px) {
+  .product-grid { grid-template-columns: 1fr; }
   .benefits { grid-template-columns: 1fr; }
   .benefits li + li { border-left: 0; }
   .footer-grid { grid-template-columns: 1fr; }

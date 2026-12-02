@@ -34,7 +34,7 @@ window.CAROLI_SERVICES = [
 window.CAROLI_PRODUCTS = [
   {
     id: "delineador", name: "Delineador Marbelucky punta plumón", price: 2.00, category: "Ojos",
-    description: "Fórmula resistente pero suave, ideal para ojos sensibles. Evita retoques y reduce la fricción sobre la piel. Resistente al agua, 36 horas.",
+    description: "Fórmula resistente pero suave, ideal para ojos sensibles. Resistente al agua, 36 horas.",
     image: "assets/delineador.jpg", alt: "Caja de delineador líquido Marbelucky 36H junto a un delineador punta plumón"
   },
   {
