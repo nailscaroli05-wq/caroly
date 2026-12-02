@@ -11,7 +11,7 @@ window.CAROLI = {
   // WhatsApp único para citas y pedidos (código de país 503 + 8 dígitos).
   whatsapp: "50362804530",
   phoneDisplay: "6280-4530",
-  hours: "Lunes a sábado, de 8:30 a. m. a 5:30 p. m.",
+  hours: "Lunes a sábado, de 8:00 a. m. a 5:30 p. m.",
   address: "Frente a Banco Cuscatlán, 4.ª Calle, Chalatenango",
   // Redes confirmadas por la clienta (solo estas dos).
   tiktok: { user: "carolinails55", url: "https://www.tiktok.com/@carolinails55" },
