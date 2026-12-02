@@ -229,10 +229,10 @@
   wire("contact-book", waUrl(appointmentMessage()));
   wire("contact-shop", waUrl("Hola, quiero consultar por los productos de Carolí."));
   wire("footer-wa", waUrl("Hola, quiero más información sobre Carolí."));
-  wire("top-ig", B.instagram.url);
   wire("top-tt", B.tiktok.url);
-  wire("footer-ig", B.instagram.url);
+  wire("top-yt", B.youtube.url);
   wire("footer-tt", B.tiktok.url);
+  wire("footer-yt", B.youtube.url);
   var tel = $("footer-tel"); if (tel) tel.href = "tel:+" + B.whatsapp;
 
   /* ── Producto destacado de la portada ── */

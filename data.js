@@ -13,8 +13,9 @@ window.CAROLI = {
   phoneDisplay: "6280-4530",
   hours: "Lunes a sábado, de 8:30 a. m. a 5:30 p. m.",
   address: "Frente a Banco Cuscatlán, 6.ª Avenida Sur, Chalatenango",
-  instagram: { user: "carolinails", url: "https://www.instagram.com/carolinails/" },
-  tiktok: { user: "caroli.tu.brillo", url: "https://www.tiktok.com/@caroli.tu.brillo" },
+  // Redes confirmadas por la clienta (solo estas dos).
+  tiktok: { user: "carolinails55", url: "https://www.tiktok.com/@carolinails55" },
+  youtube: { user: "carolinails-x4l", url: "https://www.youtube.com/@carolinails-x4l" },
   currency: "$",
   // Producto destacado en la portada (id de CAROLI_PRODUCTS).
   featuredId: "rimel",
