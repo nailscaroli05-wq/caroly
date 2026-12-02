@@ -161,6 +161,14 @@ a { color: var(--wine); }
 .contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .contact-actions { display: grid; gap: 12px; }
 
+/* Mapa */
+.map-card { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 22px; box-shadow: 0 6px 18px rgba(122,31,61,.08); }
+.map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.map-head h3 { font-size: 1.6rem; margin-bottom: 4px; }
+.map-head p { margin: 0; }
+.map-frame { border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 7; min-height: 260px; background: var(--pink); }
+.map-frame iframe { width: 100%; height: 100%; display: block; }
+
 /* Pie */
 .site-footer { margin-top: 64px; background: var(--wine); color: #f6dfe5; padding: 44px 0 18px; }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.2fr 1.1fr; gap: 28px; }
